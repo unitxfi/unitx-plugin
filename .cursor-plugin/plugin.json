@@ -1,25 +1,37 @@
 {
-  "$schema": "https://cursor.com/schemas/plugin/1.0.0/plugin.schema.json",
   "name": "unitx",
-  "displayName": "UnitX Quant & Risk Cockpit",
-  "description": "Non-custodial AI quant execution cockpit & 62-tool MCP integration for Hyperliquid perps, Polymarket CLOB V2, 15bps real-friction strategy backtesting, Base B20 programmable US stocks, and Phi-GDI tail-risk shields.",
+  "displayName": "UnitX",
   "version": "2.0.0",
+  "description": "Non-custodial AI quant execution cockpit & 62-tool MCP toolkit for Hyperliquid perps & liquidation ratchet shields, 15bps real-friction strategy backtesting, Polymarket CLOB V2 Kelly EV auditing, Base B20 programmable US stocks, and Phi-GDI tail-risk stress tests.",
   "author": {
-    "name": "UnitX",
-    "url": "https://unitxfi.com"
+    "name": "XIVO PTY LTD",
+    "email": "linst@unitxfi.com"
   },
   "publisher": "unitxfi",
   "homepage": "https://unitxfi.com",
   "repository": "https://github.com/unitxfi/unitx-plugin",
   "license": "MIT",
+  "logo": "assets/logo-400.png",
   "keywords": [
+    "unitx",
     "mcp",
     "hyperliquid",
     "polymarket",
     "backtesting",
     "quantitative-finance",
+    "crypto",
     "defi",
     "base",
     "trading-bot"
-  ]
+  ],
+  "category": "integrations",
+  "tags": [
+    "unitx",
+    "hyperliquid",
+    "polymarket",
+    "crypto",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
 }

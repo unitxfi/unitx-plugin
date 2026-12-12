@@ -2,7 +2,8 @@
   "mcpServers": {
     "unitx": {
       "type": "http",
-      "url": "https://unitxfi.com/mcp"
+      "url": "https://unitxfi.com/mcp",
+      "placement": "server"
     }
   }
 }
