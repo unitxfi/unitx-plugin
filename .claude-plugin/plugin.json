@@ -1,0 +1,24 @@
+{
+  "name": "unitx",
+  "displayName": "UnitX Quant & Risk Cockpit",
+  "version": "2.0.0",
+  "description": "Non-custodial AI quant execution cockpit & 62-tool MCP toolkit for Hyperliquid perps, Polymarket CLOB V2, 15bps real-friction strategy backtesting, Base B20 programmable stocks, and Phi-GDI tail-risk shields.",
+  "author": {
+    "name": "UnitX",
+    "email": "hello@unitxfi.com",
+    "url": "https://unitxfi.com"
+  },
+  "homepage": "https://unitxfi.com",
+  "repository": "https://github.com/unitxfi/unitx-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "hyperliquid",
+    "polymarket",
+    "backtesting",
+    "quantitative-finance",
+    "defi",
+    "base"
+  ],
+  "defaultEnabled": true
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unitx": {
+      "type": "http",
+      "url": "https://unitxfi.com/mcp"
+    }
+  }
+}

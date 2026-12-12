@@ -1,0 +1,7 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="112" height="112" rx="20" fill="#0B0D10"/>
+  <polygon points="36,22 92,22 106,36 106,92 92,106 36,106 22,92 22,36" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="miter"/>
+  <line x1="42" y1="86" x2="86" y2="42" stroke="#FFFFFF" stroke-width="7" stroke-linecap="square"/>
+  <line x1="40" y1="40" x2="50" y2="50" stroke="#FFFFFF" stroke-width="7" stroke-linecap="butt"/>
+  <line x1="78" y1="78" x2="88" y2="88" stroke="#FFFFFF" stroke-width="7" stroke-linecap="butt"/>
+</svg>

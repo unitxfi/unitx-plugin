@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "unitxfi",
+  "version": "2.0.0",
+  "description": "Official UnitX non-custodial AI quant trading, 15bps backtesting, Hyperliquid liquidation shield, and Polymarket CLOB V2 plugins for Claude Code.",
+  "owner": {
+    "name": "UnitX",
+    "email": "hello@unitxfi.com"
+  },
+  "plugins": [
+    {
+      "name": "unitx",
+      "description": "62 live MCP tools + 5 atomic skills for Hyperliquid perps & ratchet stop-losses, 15bps strategy backtesting, Polymarket CLOB V2 Kelly EV auditing, and Base B20 programmable stocks.",
+      "version": "2.0.0",
+      "author": {
+        "name": "UnitX"
+      },
+      "category": "productivity",
+      "source": "./",
+      "homepage": "https://unitxfi.com"
+    }
+  ]
+}
