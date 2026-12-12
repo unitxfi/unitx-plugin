@@ -1,0 +1,48 @@
+{
+  "name": "unitx",
+  "version": "2.0.0",
+  "description": "Non-custodial AI quantitative trading & risk cockpit for Hyperliquid perps, 15bps crypto strategy backtesting, Polymarket CLOB V2 Kelly EV radar, and Base B20 programmable US stocks.",
+  "author": {
+    "name": "XIVO PTY LTD",
+    "url": "https://unitxfi.com"
+  },
+  "homepage": "https://unitxfi.com",
+  "repository": "https://github.com/unitxfi/unitx-plugin",
+  "license": "MIT",
+  "keywords": [
+    "unitx",
+    "mcp-server",
+    "hyperliquid",
+    "polymarket",
+    "backtesting",
+    "quantitative-finance",
+    "defi",
+    "base"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "UnitX",
+    "shortDescription": "Non-custodial AI quant & risk cockpit",
+    "longDescription": "Official UnitX non-custodial AI quantitative trading & risk cockpit (operated by XIVO PTY LTD). Exposes 62 live Streamable HTTP MCP tools, interactive MCP App views, and 5 atomic skills for 6D Hyperliquid wallet PnL/fee-leak diagnostics, two-phase breakeven profit-ratchet shields, mandatory 15bps real-friction strategy backtesting, Polymarket CLOB V2 L2 orderbook & Black-Scholes N(d2) Kelly EV auditing, and Base B20 programmable US stock portfolio proofs.",
+    "developerName": "XIVO PTY LTD",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://unitxfi.com",
+    "supportURL": "https://github.com/unitxfi/unitx-plugin/issues",
+    "privacyPolicyURL": "https://unitxfi.com/privacy",
+    "termsOfServiceURL": "https://unitxfi.com/terms",
+    "defaultPrompt": [
+      "Audit wallet 0xa282e5ce5e6b127cd264e4775c80e7dab2ce7f91 for Hyperliquid PnL & fee leaks",
+      "Backtest a BTC/ETH trend_ratchet strategy under 15bps real friction and check tail risk",
+      "Scan live Polymarket CLOB V2 vs N(d2) option dislocations and Base B20 stock proofs"
+    ],
+    "brandColor": "#10B981",
+    "composerIcon": "./assets/logo-400.png",
+    "logo": "./assets/logo-400.png"
+  }
+}
