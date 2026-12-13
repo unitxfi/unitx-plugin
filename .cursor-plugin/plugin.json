@@ -1,8 +1,8 @@
 {
   "name": "unitx",
   "displayName": "UnitX",
-  "version": "2.0.0",
-  "description": "Non-custodial AI quant execution cockpit & 62-tool MCP toolkit for Hyperliquid perps & liquidation ratchet shields, 15bps real-friction strategy backtesting, Polymarket CLOB V2 Kelly EV auditing, Base B20 programmable US stocks, and Phi-GDI tail-risk stress tests.",
+  "version": "2.1.0",
+  "description": "Non-custodial AI quant IDE & 66-tool MCP execution cockpit: Zero-DSL Python L1/L2/L3 15bps strategy verifier (?profile=builder 85% token saving), Hyperliquid ratchet liquidation shield, Polymarket CLOB V2 Kelly EV radar, Base B20 0bps programmable US stocks, hedged DeFi net yield, and Tokyo 2ms / Local Dual-Box deployment.",
   "author": {
     "name": "XIVO PTY LTD",
     "email": "linst@unitxfi.com"

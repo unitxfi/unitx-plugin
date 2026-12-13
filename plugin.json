@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "unitx",
   "displayName": "UnitX",
-  "version": "2.0.0",
-  "description": "Non-custodial AI quant execution cockpit & MCP toolkit for Hyperliquid perps, Polymarket CLOB V2, Base B20 programmable stocks, and hedged DeFi yield: 6D wallet loss diagnostics, 15bps real-friction strategy backtesting, Phi-GDI tail-risk stress tests, two-phase profit-ratchet liquidation shield, and gasless headless-wallet Magic Link login.",
+  "version": "2.1.0",
+  "description": "Non-custodial AI quant IDE & 66-tool MCP execution cockpit: Zero-DSL Python L1/L2/L3 15bps strategy verifier (?profile=builder 85% token saving), Hyperliquid ratchet liquidation shield, Polymarket CLOB V2 Kelly EV radar, Base B20 0bps programmable US stocks, hedged DeFi net yield, and Tokyo 2ms / Local Dual-Box deployment.",
   "logo": "assets/logo.svg",
   "homepage": "https://unitxfi.com",
   "repository": "https://github.com/unitxfi/unitx-plugin",
@@ -12,8 +12,8 @@
     "url": "https://unitxfi.com"
   },
   "suggestedPrompts": [
+    "Write a pure Python BTC strategy and verify it with UnitX L1/L2/L3 15bps Quant Verifier",
     "Audit my 0x wallet for 90-day Hyperliquid PnL & fee leaks and open UnitX Cockpit",
-    "Backtest a BTC/ETH trend_ratchet strategy with 15bps real friction and check tail risk",
-    "Scan live Polymarket CLOB V2 mispricings and Base B20 programmable stock portfolios"
+    "Scan live Polymarket CLOB V2 mispricings and Base B20 programmable US stock portfolios"
   ]
 }

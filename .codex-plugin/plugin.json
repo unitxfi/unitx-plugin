@@ -1,6 +1,6 @@
 {
   "name": "unitx",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Non-custodial AI quantitative trading & risk cockpit for Hyperliquid perps, 15bps crypto strategy backtesting, Polymarket CLOB V2 Kelly EV radar, and Base B20 programmable US stocks.",
   "author": {
     "name": "XIVO PTY LTD",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "UnitX",
     "shortDescription": "Non-custodial AI quant & risk cockpit",
-    "longDescription": "Official UnitX non-custodial AI quantitative trading & risk cockpit (operated by XIVO PTY LTD). Exposes 62 live Streamable HTTP MCP tools, interactive MCP App views, and 5 atomic skills for 6D Hyperliquid wallet PnL/fee-leak diagnostics, two-phase breakeven profit-ratchet shields, mandatory 15bps real-friction strategy backtesting, Polymarket CLOB V2 L2 orderbook & Black-Scholes N(d2) Kelly EV auditing, and Base B20 programmable US stock portfolio proofs.",
+    "longDescription": "Official UnitX non-custodial AI quantitative trading & risk cockpit (operated by XIVO PTY LTD). Exposes 66 live Streamable HTTP MCP tools, interactive MCP App views, and 5 atomic skills for 6D Hyperliquid wallet PnL/fee-leak diagnostics, two-phase breakeven profit-ratchet shields, mandatory 15bps real-friction strategy backtesting, Polymarket CLOB V2 L2 orderbook & Black-Scholes N(d2) Kelly EV auditing, and Base B20 programmable US stock portfolio proofs.",
     "developerName": "XIVO PTY LTD",
     "category": "Developer Tools",
     "capabilities": [

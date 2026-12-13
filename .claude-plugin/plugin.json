@@ -1,8 +1,8 @@
 {
   "name": "unitx",
   "displayName": "UnitX Quant & Risk Cockpit",
-  "version": "2.0.0",
-  "description": "Non-custodial AI quant execution cockpit & 62-tool MCP toolkit for Hyperliquid perps, Polymarket CLOB V2, 15bps real-friction strategy backtesting, Base B20 programmable stocks, and Phi-GDI tail-risk shields.",
+  "version": "2.1.0",
+  "description": "Non-custodial AI quant execution cockpit & 66-tool MCP toolkit for Hyperliquid perps, Polymarket CLOB V2, 15bps real-friction strategy backtesting, Base B20 programmable stocks, and Phi-GDI tail-risk shields.",
   "author": {
     "name": "UnitX",
     "email": "hello@unitxfi.com",
