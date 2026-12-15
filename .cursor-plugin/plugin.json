@@ -2,9 +2,9 @@
   "name": "unitx",
   "displayName": "UnitX",
   "version": "2.1.0",
-  "description": "Non-custodial AI quant IDE & 66-tool MCP execution cockpit: Zero-DSL Python L1/L2/L3 15bps strategy verifier (?profile=builder 85% token saving), Hyperliquid ratchet liquidation shield, Polymarket CLOB V2 Kelly EV radar, Base B20 0bps programmable US stocks, hedged DeFi net yield, and Tokyo 2ms / Local Dual-Box deployment.",
+  "description": "Non-custodial AI quant IDE & 66-tool MCP execution cockpit: Zero-DSL Python L1/L2/L3 15bps strategy verifier (?profile=builder 85% token saving), Hyperliquid ratchet liquidation shield, Polymarket CLOB V2 Kelly EV radar, Base B20 0bps programmable US stocks, hedged DeFi net yield, and UnitX Ultra-Low-Latency Cloud / Local Dual-Box deployment.",
   "author": {
-    "name": "XIVO PTY LTD",
+    "name": "UnitX Labs",
     "email": "linst@unitxfi.com"
   },
   "publisher": "unitxfi",
